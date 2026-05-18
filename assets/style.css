@@ -1,0 +1,42 @@
+/* ── Global reset & base ──────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0F1923;
+  font-family: 'Inter', sans-serif;
+  color: #E2EAF0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Scrollbar ────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0F1923; }
+::-webkit-scrollbar-thumb { background: #1E3040; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #00C4B4; }
+
+/* ── Dash tabs override ───────────────────────────────────────── */
+.dash-tab { border: none !important; }
+.tab--selected { outline: none !important; }
+
+/* ── Slider track ─────────────────────────────────────────────── */
+.rc-slider-track { background-color: #00C4B4 !important; }
+.rc-slider-handle {
+  border-color: #00C4B4 !important;
+  background-color: #00C4B4 !important;
+}
+.rc-slider-rail { background-color: #1E3040 !important; }
+
+/* ── Checklist labels ─────────────────────────────────────────── */
+.form-check-input:checked {
+  background-color: #00C4B4 !important;
+  border-color: #00C4B4 !important;
+}
+
+/* ── Radio buttons ────────────────────────────────────────────── */
+input[type="radio"]:checked + span {
+  color: #00C4B4;
+}
